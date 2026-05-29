@@ -1,0 +1,5 @@
+crewai
+crewai-tools
+tavily-python
+requests
+python-dotenv
